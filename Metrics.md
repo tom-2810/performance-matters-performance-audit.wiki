@@ -1,24 +1,16 @@
-## Metrics
+# Metrics
 
 Aan de hand van de volgende _Metrics_ zal ik deze analyse doen:
-### Largest Contentful Paint (LCP)
+## Largest Contentful Paint (LCP)
 
 Uitleg LCP
-#### Bevindingen LCP
-#### Verbeteringen LCP
+### Bevindingen LCP
+### Verbeteringen LCP
 
 * **Cumulative Layout Shift (CLS)**
 * **First Contentful Paint (FCP)**
 * **Speed Index (SI)**
 * **Total Blocking Time (TBT)**
-
-###
-
-## Jumbo
-
-![image](https://user-images.githubusercontent.com/112861614/233443301-63ab95d1-c516-46b7-aa7b-6ed7505c6539.png)
-
-https://pagespeed.web.dev/analysis/https-www-jumbo-com/9uwdae9fkb
 
 Report from Apr 20, 2023, 7:29:51 PM
 

@@ -6,4 +6,4 @@ Voor deze opdracht doe ik een Performance Audit op de website van supermarkt Jum
 
 ![image](https://user-images.githubusercontent.com/112861614/233443301-63ab95d1-c516-46b7-aa7b-6ed7505c6539.png)
 
-https://pagespeed.web.dev/analysis/https-www-jumbo-com/9uwdae9fkb
+https://www.jumbo.com/
